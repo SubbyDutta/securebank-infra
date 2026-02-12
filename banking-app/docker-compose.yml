@@ -1,0 +1,56 @@
+version: "3.9"
+services:
+
+  redis:
+    image: redis:7-apline
+    container_name: redis-cache
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:15apline
+    container_name: postgres-db
+    env_file:
+      - .env
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  backend:
+    image: subby633/banking-backend:latest
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+
+    container_name: banking-backend
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    image: subby633/banking-frontend:latest
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+    container_name: banking-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+
+

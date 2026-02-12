@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  fraud-model:
+    image: subby633/banking-loan:latest
+    container_name: loan-model
+    ports:
+      - "8001:8001"
+    restart: unless-stopped
