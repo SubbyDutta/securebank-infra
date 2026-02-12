@@ -5,6 +5,7 @@
 [![AWS](https://img.shields.io/badge/Cloud-AWS-orange)](https://aws.amazon.com/)
 
 A comprehensive end-to-end banking application featuring high-security transaction processing, real-time fraud detection, and automated credit scoring using Machine Learning.
+- **Live Application:** [http://65.1.61.73:3000/]
 
 ## 🏗️ Architecture Overview
 
@@ -35,12 +36,12 @@ graph TD
 
 | Component | Description |
 | :--- | :--- |
-| [`banking-app/`](file:///c:/Users/rever/Downloads/banking-project/banking-app) | Core application: React frontend, Spring Boot backend, and Postgres/Redis stack. |
-| [`infra/`](file:///c:/Users/rever/Downloads/banking-project/infra) | Infrastructure as Code (Terraform) scripts for AWS deployment. |
-| [`ml-model-1/`](file:///c:/Users/rever/Downloads/banking-project/ml-model-1) | Machine Learning service for automated Loan/Credit scoring. |
-| [`ml-model-2/`](file:///c:/Users/rever/Downloads/banking-project/ml-model-2) | Machine Learning service for Real-time Fraud Detection. |
-| [`monitoring/`](file:///c:/Users/rever/Downloads/banking-project/monitoring) | Prometheus configuration for system observability. |
-| [`scripts/`](file:///c:/Users/rever/Downloads/banking-project/scripts) | Automation scripts for Docker installation and service orchestration. |
+| [`banking-app/`](file:///c:/Users/Downloads/banking-project/banking-app) | Core application: React frontend, Spring Boot backend, and Postgres/Redis stack. |
+| [`infra/`](file:///c:/Users/Downloads/banking-project/infra) | Infrastructure as Code (Terraform) scripts for AWS deployment. |
+| [`ml-model-1/`](file:///c:/Users/Downloads/banking-project/ml-model-1) | Machine Learning service for automated Loan/Credit scoring. |
+| [`ml-model-2/`](file:///c:/Users/Downloads/banking-project/ml-model-2) | Machine Learning service for Real-time Fraud Detection. |
+| [`monitoring/`](file:///c:/Users/Downloads/banking-project/monitoring) | Prometheus configuration for system observability. |
+| [`scripts/`](file:///c:/Users/Downloads/banking-project/scripts) | Automation scripts for Docker installation and service orchestration. |
 
 ## 🚀 Deployment
 
@@ -71,6 +72,7 @@ Run the provided setup scripts on the target EC2 instances:
 - **Banking Backend:** [https://github.com/SubbyDutta/SubbyBankbackend]
 - **ML Services (Fraud):** [https://github.com/SubbyDutta/FraudPython]
 - **ML Services (Loan):** [https://github.com/SubbyDutta/SubbyPythonLoan]
+- **ML Services:** [https://github.com/SubbyDutta/ML-MODELS]
 
 
 ## 3.project overview 
