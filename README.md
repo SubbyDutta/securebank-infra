@@ -6,7 +6,7 @@
 
 A comprehensive end-to-end banking application featuring high-security transaction processing, real-time fraud detection, and automated credit scoring using Machine Learning.
 - **Live Application:** [http://65.1.61.73:3000/]
-
+--**ADMIN USER AND PASSWORD:**[SUBHAM123 ,PASS-8017798434]
 ## 🏗️ Architecture Overview
 
 The system is designed with a microservices-inspired architecture, orchestrated using Docker Compose and deployed on AWS EC2 instances via Terraform.
